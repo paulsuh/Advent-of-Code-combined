@@ -1,0 +1,3 @@
+[submodule "Inputs"]
+	path = Inputs
+	url = git@github.com:paulsuh/Advent-of-Code-combined-inputs.git
